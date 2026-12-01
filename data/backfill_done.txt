@@ -20,6 +20,7 @@ eip|Arabic|2026-07-01
 eip|Arabic|2026-08-01
 eip|Arabic|2026-09-01
 eip|Arabic|2026-10-01
+eip|Arabic|2026-11-01
 eip|English|2025-01-01
 eip|English|2025-02-01
 eip|English|2025-03-01
@@ -42,6 +43,7 @@ eip|English|2026-07-01
 eip|English|2026-08-01
 eip|English|2026-09-01
 eip|English|2026-10-01
+eip|English|2026-11-01
 eip|French|2025-01-01
 eip|French|2025-02-01
 eip|French|2025-03-01
@@ -64,6 +66,7 @@ eip|French|2026-07-01
 eip|French|2026-08-01
 eip|French|2026-09-01
 eip|French|2026-10-01
+eip|French|2026-11-01
 eip|German|2025-01-01
 eip|German|2025-02-01
 eip|German|2025-03-01
@@ -86,6 +89,7 @@ eip|German|2026-07-01
 eip|German|2026-08-01
 eip|German|2026-09-01
 eip|German|2026-10-01
+eip|German|2026-11-01
 eip|Spanish|2025-01-01
 eip|Spanish|2025-02-01
 eip|Spanish|2025-03-01
@@ -108,3 +112,4 @@ eip|Spanish|2026-07-01
 eip|Spanish|2026-08-01
 eip|Spanish|2026-09-01
 eip|Spanish|2026-10-01
+eip|Spanish|2026-11-01

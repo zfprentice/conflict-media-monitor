@@ -1,17 +1,17 @@
 {
- "slots_ingested": 49,
+ "slots_ingested": 63,
  "slots_remaining": 1,
  "files_missing": 0,
  "slots_deferred": 1,
  "news_failed": 0,
  "news_total": 32,
- "mentions_new": 0,
+ "mentions_new": 1,
  "weeks_filled": 0,
  "weeks_empty": 0,
  "months_filled": 5,
- "generated_at": "2026-12-09T11:28:58+00:00",
+ "generated_at": "2026-12-10T03:06:52+00:00",
  "complete_days": 91,
- "history_days": 141,
- "seconds": 68,
+ "history_days": 142,
+ "seconds": 61,
  "total_countries": 27
 }

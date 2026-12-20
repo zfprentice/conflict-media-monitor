@@ -5,13 +5,13 @@
  "slots_deferred": 1,
  "news_failed": 0,
  "news_total": 32,
- "mentions_new": 0,
+ "mentions_new": 1,
  "weeks_filled": 0,
  "weeks_empty": 0,
  "months_filled": 5,
- "generated_at": "2026-12-20T12:22:57+00:00",
+ "generated_at": "2026-12-20T19:21:04+00:00",
  "complete_days": 91,
  "history_days": 152,
- "seconds": 48,
+ "seconds": 59,
  "total_countries": 27
 }
